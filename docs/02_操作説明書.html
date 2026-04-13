@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SEO診断ツール 操作説明書</title>
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","BIZ UDPGothic",Meiryo,sans-serif;line-height:1.8;color:#1a1a2e;background:#f8f9fc;padding:2rem 1rem}.container{max-width:860px;margin:0 auto;background:#fff;border-radius:16px;box-shadow:0 4px 24px rgba(0,0,0,.06);padding:3rem}h1{font-size:1.8rem;color:#2563eb;border-bottom:3px solid #2563eb;padding-bottom:.5rem;margin-bottom:1.5rem}h2{font-size:1.35rem;color:#1e40af;margin-top:2.5rem;margin-bottom:.75rem;padding-left:.75rem;border-left:4px solid #3b82f6}h3{font-size:1.1rem;color:#1d4ed8;margin-top:1.5rem;margin-bottom:.5rem}p{margin-bottom:.75rem}hr{border:none;border-top:1px solid #e5e7eb;margin:2rem 0}table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.9rem}th,td{border:1px solid #e5e7eb;padding:.6rem .8rem;text-align:left}th{background:#eff6ff;color:#1e40af;font-weight:600}tr:nth-child(even) td{background:#f8faff}pre{background:#1e1e2e;color:#cdd6f4;border-radius:10px;padding:1rem 1.25rem;overflow-x:auto;margin:.75rem 0 1rem;font-size:.85rem;line-height:1.6}code{font-family:"Cascadia Code","Fira Code",Consolas,monospace}p code,li code{background:#eff6ff;color:#2563eb;padding:.15rem .4rem;border-radius:4px;font-size:.88em}ul,ol{margin:.5rem 0 1rem 1.5rem}li{margin-bottom:.3rem}strong{color:#1e40af}@media(max-width:640px){.container{padding:1.5rem}h1{font-size:1.4rem}}
+  </style>
+</head>
+<body>
+<div class="container">
+
+<h1>SEO診断ツール 操作説明書</h1>
+
+<h2>1. アプリの基本操作</h2>
+<p>対象ページのHTMLソースコードを貼り付けるだけで、SEOの問題点を即座にチェックできます。<br>HTMLはサーバーに送信されず、すべてブラウザ内で処理されるため安心です。</p>
+
+<hr>
+
+<h2>2. HTMLの取得方法</h2>
+<ol>
+  <li>診断したいページをブラウザで開く</li>
+  <li>右クリック →「ページのソースを表示」を選択</li>
+  <li><code>Ctrl + A</code>（全選択）→ <code>Ctrl + C</code>（コピー）</li>
+  <li>アプリの入力欄に <code>Ctrl + V</code>（貼り付け）</li>
+</ol>
+
+<hr>
+
+<h2>3. SEO診断の実行</h2>
+<ol>
+  <li>HTMLを入力欄に貼り付ける（または「サンプルを入れる」ボタンでテスト用HTMLを挿入）</li>
+  <li>「🔍 SEO診断を実行」ボタンをクリック</li>
+  <li>スコア・統計・診断結果が表示される</li>
+</ol>
+
+<hr>
+
+<h2>4. スコアの見方</h2>
+<table>
+  <tr><th>スコア</th><th>評価</th><th>色</th></tr>
+  <tr><td>90〜100</td><td>優秀</td><td>緑</td></tr>
+  <tr><td>80〜89</td><td>良好</td><td>緑</td></tr>
+  <tr><td>60〜79</td><td>改善の余地あり</td><td>黄</td></tr>
+  <tr><td>40〜59</td><td>要改善</td><td>赤</td></tr>
+  <tr><td>0〜39</td><td>深刻な問題あり</td><td>赤</td></tr>
+</table>
+<h3>減点ルール</h3>
+<ul>
+  <li>❌ エラー: -15点（致命的な問題）</li>
+  <li>⚠️ 警告: -7点（改善推奨）</li>
+  <li>💡 情報: -2点（参考情報）</li>
+  <li>✅ 合格: 減点なし</li>
+</ul>
+
+<hr>
+
+<h2>5. 診断結果の見方</h2>
+<h3>ページ統計（10項目）</h3>
+<table>
+  <tr><th>項目</th><th>説明</th></tr>
+  <tr><td>title文字数</td><td>titleタグのテキスト長</td></tr>
+  <tr><td>description文字数</td><td>meta descriptionの長さ</td></tr>
+  <tr><td>h1タグ</td><td>h1要素の数</td></tr>
+  <tr><td>h2タグ</td><td>h2要素の数</td></tr>
+  <tr><td>h3タグ</td><td>h3要素の数</td></tr>
+  <tr><td>画像</td><td>img要素の数</td></tr>
+  <tr><td>alt未設定画像</td><td>alt属性のない画像の数</td></tr>
+  <tr><td>リンク数</td><td>aタグの総数</td></tr>
+  <tr><td>外部リンク</td><td>http/httpsで始まるリンクの数</td></tr>
+  <tr><td>テキスト量</td><td>bodyのテキスト文字数</td></tr>
+</table>
+
+<h3>フィルタ機能</h3>
+<p>診断結果は「すべて・❌エラー・⚠️警告・💡情報・✅合格」でフィルタリングできます。</p>
+
+<hr>
+
+<h2>6. ダークモード</h2>
+<p>画面右上の丸いボタンで切り替えできます。初回アクセス時はシステム設定に自動追従。手動切り替えは記憶されます。</p>
+
+<hr>
+
+<h2>7. 名前の設定</h2>
+<p>Vercelの環境変数 <code>VITE_OWNER_NAME</code> に名前を設定すると、タイトルに「○○さんのSEO診断ツール」と表示されます。</p>
+
+<hr>
+
+<h2>8. 顧客への配布・販売方法</h2>
+<pre><code>GitHubリポジトリ（1つだけ）
+     │
+     ├── Vercelプロジェクト① あなた用
+     ├── Vercelプロジェクト② 田中さん用（VITE_OWNER_NAME = 田中太郎）
+     └── Vercelプロジェクト③ 鈴木さん用（VITE_OWNER_NAME = 鈴木花子）</code></pre>
+<ol>
+  <li>https://vercel.com/new → <code>seo-checker</code> を Import</li>
+  <li>プロジェクト名を変更</li>
+  <li>環境変数 <code>VITE_OWNER_NAME</code> に顧客の名前を設定</li>
+  <li>「Deploy」→ URLを顧客に共有</li>
+</ol>
+
+<hr>
+
+<h2>9. アプリの更新方法</h2>
+<pre><code>① Cursorでコードを修正
+② git add -A && git commit -m "変更内容" && git push
+③ Vercelが自動再デプロイ（1〜2分で完了）</code></pre>
+
+</div>
+</body>
+</html>
